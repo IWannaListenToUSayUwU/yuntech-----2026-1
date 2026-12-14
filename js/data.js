@@ -1,5 +1,11 @@
 import { supabase } from "./supabase.js";
 
+// 單元分組：閱讀頁的標籤列會把同一組的單元收成一個標籤，點開才列出各章
+// 之後有期末範圍就在這裡加一組，例如 { key: "final", title: "期末", unitIds: [6, 7, 8, 9] }
+export const GROUPS = [
+  { key: "mid", title: "期中", unitIds: [1, 2, 3, 4, 5] },
+];
+
 // Supabase 一次最多回 1000 筆，題目多了要分頁抓
 const PAGE_SIZE = 1000;
 

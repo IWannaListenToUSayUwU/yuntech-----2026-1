@@ -107,10 +107,18 @@ h1 .term { color: var(--muted); font-weight: 500; }
 .chips {
   display: flex;
   gap: 8px;
+  flex-wrap: wrap;
   margin: 16px 0 12px;
-  overflow-x: auto;
-  scrollbar-width: none;
 }
+
+/* 展開的分組底下那一列章節，縮排並加一條線表示是從屬關係 */
+.chips.sub {
+  margin-top: -4px;
+  padding-left: 12px;
+  border-left: 2px solid var(--accent-soft);
+}
+
+.chip.group.open { border-color: var(--accent); }
 
 .chip {
   flex: none;
